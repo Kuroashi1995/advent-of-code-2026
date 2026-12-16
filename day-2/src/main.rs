@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 
 fn main() {
-    // let input = "groovyyoyo";
+    let input = "groovyyoyo";
 
     println!("initial distance: {}", day_2_part_1(input));
     println!("best order: {}", day_2_part_2(input));
